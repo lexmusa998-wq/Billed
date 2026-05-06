@@ -1,2 +1,2 @@
-# Billed
+# BioApp
 Biology app
